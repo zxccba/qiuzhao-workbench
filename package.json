@@ -1,0 +1,9 @@
+{
+  "name": "qiuzhao-workbench",
+  "version": "0.22.0",
+  "private": true,
+  "description": "秋招工作台 · 在线演示版（静态页 + AI 转发代理）",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

@@ -1,0 +1,1296 @@
+{
+  "profile_id": "me",
+  "note": "岗位定向预设：简历生成页「岗位定向一键生成」的数据源。pick=勾选的经历模块id，intent=求职意向，badge=页眉徽章，skills=专业技能栏（每行一条），tpl=配色。改这个文件即可调整，不用动代码。",
+  "presets": [
+    {
+      "id": "aigc",
+      "name": "AIGC / AI内容运营",
+      "tpl": "c-rose",
+      "intent": "AIGC / AI 内容运营（实习 · 可转正）",
+      "badge": "可全职实习6个月",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-edu",
+        "exp-resume-agent",
+        "exp-xianyu",
+        "exp-douyin-knowledge"
+      ],
+      "skills": [
+        "AI 工具：DeepSeek · 扣子（Coze）智能体搭建 · 剪映 / PS · AI 辅助批量素材处理",
+        "数据与办公：Excel（VLOOKUP / SUMIF / 数据透视表）· SQL 基础查询 · 数据台账与复盘报告",
+        "内容与社群：短视频策划剪辑 · 公众号图文排版 · 社群分层 SOP（拉新-促活-召回）· A/B 测试"
+      ]
+    },
+    {
+      "id": "aitool",
+      "name": "AI应用 / 工具运营",
+      "tpl": "c-blue",
+      "intent": "AI 应用运营 / AI 工具运营（实习 · 可转正）",
+      "badge": "可全职实习6个月",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-edu",
+        "exp-jobbench",
+        "exp-xianyu",
+        "exp-douyin-knowledge"
+      ],
+      "skills": [
+        "AI 工具：DeepSeek · 扣子（Coze）智能体搭建 · WorkBuddy · AI 辅助编程（Python / JS）",
+        "数据与办公：Excel（VLOOKUP / SUMIF / 数据透视表）· SQL 基础查询 · 数据台账与复盘报告",
+        "AI 运营：智能体搭建与 Prompt 调试 · 效果评测与 badcase 复盘 · 公众号图文排版 · 社群运营 SOP"
+      ]
+    },
+    {
+      "id": "aiprod",
+      "name": "AI 产品运营",
+      "tpl": "c-purple",
+      "intent": "AI 产品运营（实习 · 可转正）",
+      "badge": "可全职实习6个月",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-edu",
+        "exp-jobbench",
+        "exp-xianyu",
+        "exp-douyin-knowledge"
+      ],
+      "skills": [
+        "AI 工具：DeepSeek · 扣子（Coze）智能体搭建 · WorkBuddy · AI 辅助编程（Python / JS）",
+        "数据与办公：Excel（VLOOKUP / SUMIF / 数据透视表）· SQL 基础查询 · 数据台账与复盘报告",
+        "产品与运营：PRD 撰写 · 需求文档与验收标准 · 业务流程梳理（手绘）· Figma 低保真线框 · Prompt 调试与 badcase 复盘"
+      ]
+    },
+    {
+      "id": "user",
+      "name": "用户运营 / 私域运营",
+      "tpl": "c-green",
+      "intent": "用户运营 / 私域运营（实习 · 可转正）",
+      "badge": "可全职实习6个月",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-meituan",
+        "exp-jobbench",
+        "exp-xianyu"
+      ],
+      "skills": [
+        "AI 工具：DeepSeek · 扣子（Coze）智能体搭建 · 剪映 / PS · AI 辅助批量素材处理",
+        "数据与办公：Excel（VLOOKUP / SUMIF / 数据透视表）· SQL 基础查询 · 数据台账与复盘报告",
+        "用户运营：私域社群分层 SOP · 活动策划与执行 · 用户调研与分层触达 · 复购/转化指标复盘"
+      ]
+    },
+    {
+      "id": "content-lexin",
+      "name": "乐信圣文 · 内容运营实习生",
+      "tpl": "c-rose",
+      "intent": "内容运营实习生",
+      "badge": "可全职实习6个月",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-edu",
+        "exp-jobbench",
+        "exp-xianyu",
+        "exp-douyin-knowledge"
+      ],
+      "skills": [
+        "AI 工具：DeepSeek · 扣子（Coze）智能体搭建 · 剪映 / PS · AI 辅助批量素材处理",
+        "数据与办公：Excel（VLOOKUP / SUMIF / 数据透视表）· SQL 基础查询 · 数据台账与复盘报告",
+        "内容与社群：短视频策划剪辑 · 公众号图文排版 · 社群分层 SOP（拉新-促活-召回）· A/B 测试"
+      ]
+    },
+    {
+      "id": "aipm-project",
+      "name": "AI 产品项目专员/助理",
+      "tpl": "c-blue",
+      "intent": "AI 产品项目专员 / 助理",
+      "badge": "可全职实习6个月",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-edu",
+        "exp-jobbench",
+        "exp-xianyu"
+      ],
+      "skills": [
+        "AI 工具：DeepSeek · 扣子（Coze）智能体搭建 · WorkBuddy · AI 辅助编程（Python / JS）",
+        "数据与办公：Excel（VLOOKUP / SUMIF / 数据透视表）· SQL 基础查询 · 数据台账与复盘报告",
+        "流程与协同：SOP 与验收标准制定 · 排期与风险跟踪 · 跨部门协作 · 复盘文档沉淀",
+        "产品方法：需求文档（PRD）· 业务流程梳理 · 竞品分析 · 原型工具：Figma 低保真线框 · Axure 在学"
+      ]
+    },
+    {
+      "id": "aipm-intern",
+      "name": "AI 产品实习生",
+      "tpl": "c-purple",
+      "intent": "AI 产品实习生",
+      "badge": "可全职实习6个月",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-edu",
+        "exp-jobbench",
+        "exp-xianyu"
+      ],
+      "skills": [
+        "AI 工具：DeepSeek · 扣子（Coze）智能体搭建 · WorkBuddy · AI 辅助编程（Python / JS）",
+        "数据与办公：Excel（VLOOKUP / SUMIF / 数据透视表）· SQL 基础查询 · 数据台账与复盘报告",
+        "产品方法：需求文档（PRD）· 业务流程梳理 · 竞品分析 · 原型工具：Figma 低保真线框 · Axure 在学"
+      ]
+    },
+    {
+      "id": "llm-data-op",
+      "name": "智者四海 · 大模型数据运营",
+      "tpl": "c-blue",
+      "intent": "大模型数据运营（实习）",
+      "badge": "可全职实习6个月",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-edu",
+        "exp-jobbench",
+        "exp-xianyu"
+      ],
+      "skills": [
+        "AI 工具：DeepSeek · 扣子（Coze）智能体搭建 · WorkBuddy · AI 辅助编程（Python / JS）",
+        "数据与办公：Excel（VLOOKUP / SUMIF / 数据透视表）· SQL 基础查询 · 数据台账与复盘报告",
+        "语料与评测：对话语料整理与规范沉淀 · Prompt 效果评测 · badcase 台账与回归验证"
+      ]
+    },
+    {
+      "id": "hero-aipm",
+      "name": "英雄游戏 · AI产品经理",
+      "tpl": "c-purple",
+      "intent": "AI 产品经理（游戏方向 · 实习）",
+      "badge": "可全职实习6个月",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-edu",
+        "exp-jobbench",
+        "exp-xianyu"
+      ],
+      "skills": [
+        "AI 工具：DeepSeek · 扣子（Coze）智能体搭建 · WorkBuddy · AI 辅助编程（Python / JS）",
+        "数据与办公：Excel（VLOOKUP / SUMIF / 数据透视表）· SQL 基础查询 · 数据台账与复盘报告",
+        "产品方法与生态：需求文档（PRD）· 业务流程梳理 · 竞品分析 · Figma 低保真线框 · Axure 在学· 重度手游玩家 · UGC 社区认知"
+      ]
+    },
+    {
+      "id": "svc-aipm",
+      "name": "智能产品经理实习生 · 客服产品",
+      "tpl": "c-green",
+      "intent": "智能产品经理实习生（客服产品）",
+      "badge": "可全职实习6个月",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-edu",
+        "exp-jobbench",
+        "exp-xianyu"
+      ],
+      "skills": [
+        "AI 工具：DeepSeek · 扣子（Coze）智能体搭建 · WorkBuddy · AI 辅助编程（Python / JS）",
+        "数据与办公：Excel（VLOOKUP / SUMIF / 数据透视表）· SQL 基础查询 · 数据台账与复盘报告",
+        "产品方法：需求文档（PRD）· 业务流程梳理 · 竞品分析 · 原型工具：Figma 低保真线框 · Axure 在学"
+      ]
+    },
+    {
+      "id": "aiapp-game",
+      "name": "AI应用产品实习生 · 游戏工具",
+      "tpl": "c-blue",
+      "intent": "AI 应用产品实习生（游戏 Wiki / 内部工具 / AI 应用）",
+      "badge": "可全职实习6个月",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-edu",
+        "exp-jobbench",
+        "exp-xianyu"
+      ],
+      "skills": [
+        "AI 工具：DeepSeek · 扣子（Coze）智能体搭建 · WorkBuddy · AI 辅助编程（Python / JS）",
+        "数据与办公：Excel（VLOOKUP / SUMIF / 数据透视表）· SQL 基础查询 · 数据台账与复盘报告",
+        "产品方法与生态：需求文档（PRD）· 业务流程梳理 · 竞品分析 · Figma 低保真线框 · Axure 在学· 重度手游玩家 · UGC 社区认知"
+      ]
+    },
+    {
+      "id": "zkj-ai",
+      "name": "中关村科金 · AI训练实习生",
+      "tpl": "c-rose",
+      "intent": "AI 训练实习生（对话语料 / 智能机器人）",
+      "badge": "成都本地 · 出勤稳定",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-edu",
+        "exp-resume-agent",
+        "exp-xianyu",
+        "exp-douyin-knowledge"
+      ],
+      "skills": [
+        "AI 工具：DeepSeek · 扣子（Coze）智能体搭建 · WorkBuddy · AI 辅助编程（Python / JS）",
+        "数据与办公：Excel（VLOOKUP / SUMIF / 数据透视表）· SQL 基础查询 · 数据台账与复盘报告",
+        "语料与评测：对话语料整理与规范沉淀 · Prompt 效果评测 · badcase 台账与回归验证"
+      ]
+    },
+    {
+      "id": "wangchen-content",
+      "name": "望尘科技 · 内容运营实习生(篮球迷)",
+      "tpl": "c-green",
+      "intent": "内容运营实习生（游戏玩家生态 · 篮球/足球向）",
+      "badge": "可全职实习6个月",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-edu",
+        "exp-jobbench",
+        "exp-xianyu",
+        "exp-douyin-knowledge"
+      ],
+      "skills": [
+        "AI 工具：DeepSeek · 扣子（Coze）智能体搭建 · 剪映 / PS · AI 辅助批量素材处理",
+        "数据与办公：Excel（VLOOKUP / SUMIF / 数据透视表）· SQL 基础查询 · 数据台账与复盘报告",
+        "内容与社区生态：垂类视频号 ×2 共 2.3 万粉（路亚 / 台钓）· 4 条播放破 10 万（最高 47.5 万）"
+      ]
+    },
+    {
+      "id": "app-pm",
+      "name": "APP产品实习生 · 教育/小游戏",
+      "tpl": "c-purple",
+      "intent": "APP 产品实习生（教育 / 小游戏方向）",
+      "badge": "可全职实习6个月",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-edu",
+        "exp-jobbench",
+        "exp-xianyu",
+        "exp-douyin-knowledge"
+      ],
+      "skills": [
+        "AI 工具：DeepSeek · 扣子（Coze）智能体搭建 · WorkBuddy · AI 辅助编程（Python / JS）",
+        "数据与办公：Excel（VLOOKUP / SUMIF / 数据透视表）· SQL 基础查询 · 数据台账与复盘报告",
+        "产品方法：需求文档（PRD）· 业务流程梳理 · 竞品分析 · 原型工具：Figma 低保真线框 · Axure 在学"
+      ]
+    },
+    {
+      "id": "lemanduo-gpm",
+      "name": "乐曼多 · 游戏PM实习生",
+      "tpl": "c-blue",
+      "intent": "游戏 PM 实习生（外包流程管理）",
+      "badge": "可全职实习6个月",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-edu",
+        "exp-jobbench",
+        "exp-xianyu"
+      ],
+      "skills": [
+        "AI 工具：DeepSeek · 扣子（Coze）智能体搭建 · WorkBuddy · AI 辅助编程（Python / JS）",
+        "数据与办公：Excel（VLOOKUP / SUMIF / 数据透视表）· SQL 基础查询 · 数据台账与复盘报告",
+        "产品方法与生态：需求文档（PRD）· 业务流程梳理 · 竞品分析 · Figma 低保真线框 · Axure 在学· 重度手游玩家 · UGC 社区认知"
+      ]
+    },
+    {
+      "id": "aipy-op",
+      "name": "AI运营实习生（AiPy）",
+      "tpl": "c-rose",
+      "intent": "AI运营实习生",
+      "badge": "可全职实习6个月",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-edu",
+        "exp-resume-agent",
+        "exp-xianyu",
+        "exp-douyin-knowledge"
+      ],
+      "skills": [
+        "AI 工具：DeepSeek · 扣子（Coze）智能体搭建 · WorkBuddy · AI 辅助编程（Python / JS）",
+        "数据与办公：Excel（VLOOKUP / SUMIF / 数据透视表）· SQL 基础查询 · 数据台账与复盘报告",
+        "AI 运营：智能体搭建与 Prompt 调试 · 效果评测与 badcase 复盘 · 公众号图文排版 · 社群运营 SOP"
+      ]
+    },
+    {
+      "id": "aipm-bd",
+      "name": "AI产品实习生",
+      "tpl": "c-purple",
+      "intent": "AI产品实习生",
+      "badge": "可全职实习6个月",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-edu",
+        "exp-jobbench",
+        "exp-xianyu"
+      ],
+      "skills": [
+        "AI 工具：DeepSeek · 扣子（Coze）智能体搭建 · WorkBuddy · AI 辅助编程（Python / JS）",
+        "数据与办公：Excel（VLOOKUP / SUMIF / 数据透视表）· SQL 基础查询 · 数据台账与复盘报告",
+        "产品方法：需求文档（PRD）· 业务流程梳理 · 竞品分析 · 原型工具：Figma 低保真线框 · Axure 在学"
+      ]
+    },
+    {
+      "id": "aiprod-data",
+      "name": "AI产品运营实习生",
+      "tpl": "c-blue",
+      "intent": "AI产品运营实习生",
+      "badge": "可全职实习6个月",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-edu",
+        "exp-jobbench",
+        "exp-xianyu",
+        "exp-douyin-knowledge"
+      ],
+      "skills": [
+        "AI 工具：DeepSeek · 扣子（Coze）智能体搭建 · WorkBuddy · AI 辅助编程（Python / JS）",
+        "数据与办公：Excel（VLOOKUP / SUMIF / 数据透视表）· SQL 基础查询 · 数据台账与复盘报告",
+        "业务与数据：PRD 撰写 · 需求文档与验收标准 · 业务流程梳理（手绘）· Figma 低保真线框 · SKU / 订单全流程跟进 · 转化漏斗分析"
+      ]
+    },
+    {
+      "id": "jd-aiprod",
+      "name": "京东科技集团 · ai产品运营",
+      "tpl": "c-purple",
+      "intent": "AI产品运营（AI外呼 · 数字员工方向）",
+      "badge": "可全职实习6个月",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-edu",
+        "exp-resume-agent",
+        "exp-xianyu",
+        "exp-douyin-knowledge"
+      ],
+      "skills": [
+        "AI 工具：DeepSeek · 扣子（Coze）智能体搭建 · WorkBuddy · AI 辅助编程（Python / JS）",
+        "数据与办公：Excel（VLOOKUP / SUMIF / 数据透视表）· SQL 基础查询 · 数据台账与复盘报告",
+        "产品与运营：PRD 撰写 · 需求文档与验收标准 · 业务流程梳理（手绘）· Figma 低保真线框 · Prompt 调试与 badcase 复盘"
+      ]
+    },
+    {
+      "id": "chengdu-pm",
+      "name": "成都 · 产品经理实习生",
+      "tpl": "c-blue",
+      "intent": "产品经理实习生（需求管理 · PRD · 原型设计）",
+      "badge": "成都本地 · 5天/周可长期",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-edu",
+        "exp-jobbench",
+        "exp-xianyu"
+      ],
+      "skills": [
+        "需求与文档：需求调研与业务痛点梳理 · PRD 需求规格说明书 · 业务流程图 / 用例清单 · 需求变更与追溯台账",
+        "原型与工具：Axure / 墨刀 原型绘制 · XMind 业务架构与思维导图 · 飞书 / 禅道 / Jira 任务登记与进度跟进",
+        "数据与 AI：Excel（透视表 / VLOOKUP）· SQL 基础查询 · 熟悉 RAG / AI 智能体，能对接研发沟通 AI 需求 · 跨团队协同与上线复盘"
+      ]
+    },
+    {
+      "id": "ludashi-pm",
+      "name": "鲁大师 · 产品实习生",
+      "tpl": "c-green",
+      "intent": "产品实习生",
+      "badge": "可全职实习6个月",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-edu",
+        "exp-jobbench",
+        "exp-xianyu"
+      ],
+      "skills": [
+        "AI 工具：DeepSeek · 扣子（Coze）智能体搭建 · WorkBuddy · AI 辅助编程（Python / JS）",
+        "数据与办公：Excel（VLOOKUP / SUMIF / 数据透视表）· SQL 基础查询 · 数据台账与复盘报告",
+        "产品方法：需求文档（PRD）· 业务流程梳理 · 竞品分析 · 原型工具：Figma 低保真线框 · Axure 在学"
+      ]
+    },
+    {
+      "id": "tesla-growth",
+      "name": "特斯拉 Tesla · 用户增长与运营实习生",
+      "tpl": "c-green",
+      "intent": "用户增长与运营实习生",
+      "badge": "可全职实习6个月",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-meituan",
+        "exp-jobbench",
+        "exp-xianyu"
+      ],
+      "skills": [
+        "AI 工具：DeepSeek · 扣子（Coze）智能体搭建 · 剪映 / PS · AI 辅助批量素材处理",
+        "数据与办公：Excel（VLOOKUP / SUMIF / 数据透视表）· SQL 基础查询 · 数据台账与复盘报告",
+        "增长与活动：活动策划与权益投放 · 抖音/小红书/视频号平台运营 · 海报与视频物料 · 数据复盘"
+      ]
+    },
+    {
+      "id": "aipy-agent",
+      "name": "AI Agent 产品测试运营实习生（AiPy）",
+      "tpl": "c-blue",
+      "intent": "AI Agent 产品测试运营实习生",
+      "badge": "可全职实习6个月",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-edu",
+        "exp-jobbench",
+        "exp-xianyu",
+        "exp-douyin-knowledge"
+      ],
+      "skills": [
+        "AI 工具：DeepSeek · 扣子（Coze）智能体搭建 · WorkBuddy · AI 辅助编程（Python / JS）",
+        "数据与办公：Excel（VLOOKUP / SUMIF / 数据透视表）· SQL 基础查询 · 数据台账与复盘报告",
+        "Agent 测试：功能测试用例设计（可用性/兼容性/稳定性）· 问题复现记录（环境/步骤/预期/实际）· badcase 台账"
+      ]
+    },
+    {
+      "id": "hero-aiapp",
+      "name": "英雄游戏 · AI应用产品实习生",
+      "tpl": "c-purple",
+      "intent": "AI应用产品实习生",
+      "badge": "可全职实习6个月",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-edu",
+        "exp-jobbench",
+        "exp-xianyu",
+        "exp-douyin-knowledge"
+      ],
+      "skills": [
+        "AI 工具：DeepSeek · 扣子（Coze）智能体搭建 · WorkBuddy · AI 辅助编程（Python / JS）",
+        "数据与办公：Excel（VLOOKUP / SUMIF / 数据透视表）· SQL 基础查询 · 数据台账与复盘报告",
+        "产品方法与生态：需求文档（PRD）· 业务流程梳理 · 竞品分析 · Figma 低保真线框 · Axure 在学· 重度手游玩家 · UGC 社区认知"
+      ]
+    },
+    {
+      "id": "sanjiekeaipm",
+      "name": "三节课 · AI产品实习生",
+      "tpl": "c-purple",
+      "intent": "AI 产品实习生（智能教育产品）",
+      "badge": "成都本地 · 可实习 3 个月（每周 5 天）",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-edu",
+        "exp-jobbench",
+        "exp-xianyu",
+        "exp-douyin-knowledge"
+      ],
+      "skills": [
+        "AI 工具：DeepSeek · 扣子（Coze）智能体搭建 · WorkBuddy · AI 辅助编程（Python / JS）",
+        "数据与办公：Excel（VLOOKUP / SUMIF / 数据透视表）· SQL 基础查询 · 数据台账与复盘报告",
+        "产品方法：需求文档（PRD）· 业务流程梳理 · 竞品分析 · 原型工具：Figma 低保真线框 · Axure 在学"
+      ]
+    },
+    {
+      "id": "aipm-solution",
+      "name": "AI产品实习生 · 方案支持",
+      "tpl": "c-purple",
+      "intent": "AI 产品实习生（方案支持 · PRD · 原型设计）",
+      "badge": "可全职实习 · 稳定6个月以上",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-edu",
+        "exp-jobbench",
+        "exp-xianyu"
+      ],
+      "skills": [
+        "AI 工具与 Prompt：DeepSeek / 豆包 / 通义千问 等主流大模型日常重度使用 · Prompt 编写与调优 · 扣子（Coze）智能体搭建 · AI 辅助编程（Python / JS）",
+        "产品与文档：需求收集与梳理 · 竞品分析报告 · PRD 需求文档撰写 · 页面流程与交互逻辑梳理 · XMind 业务架构 · Axure / 墨刀 原型（学习中，可快速上手）· 跨环节协作与需求评审",
+        "数据与办公：Excel（VLOOKUP / SUMIF / 数据透视表）· SQL 基础查询 · Python 基础脚本 · 功能调用频次与 AI 效果数据复盘 · 运营分析报告 · demo 测试反馈记录"
+      ]
+    },
+    {
+      "id": "chaoxing-course",
+      "name": "超星集团 · 课程经理实习生",
+      "tpl": "c-blue",
+      "intent": "课程经理实习生（课程建设 · 内容设计 · 智能体搭建）",
+      "badge": "成都本地 · 可稳定实习",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-edu",
+        "exp-resume-agent",
+        "exp-xianyu"
+      ],
+      "skills": [
+        "AI 工具与智能体：DeepSeek / 豆包 / 通义千问 日常使用 · Prompt 编写与调优 · 扣子（Coze）智能体搭建（含评分维度设计与人工复核机制）· AI 辅助编程（Python / JS）",
+        "内容与课程建设：客户需求收集与分类沉淀（1000+ 条）· 资料整理与知识结构化 · 教学类短视频剪辑（日更 1 条）· 行业白皮书撰写（2 份）· 文案撰写与选题策划 · 宣传物料素材收集",
+        "调研与协作：Excel（数据透视表 / VLOOKUP / SUMIF）· 市场调研与竞品分析 · 需求分类台账与复盘报告 · 跨角色沟通与进度跟进 · 内容审核标准梳理"
+      ]
+    },
+    {
+      "id": "yishou-pm",
+      "name": "未来一手 · 产品经理（电商平台）",
+      "tpl": "c-amber",
+      "intent": "产品经理（电商平台 · 需求分析 · 功能迭代）",
+      "badge": "广州可到岗 · 可长期实习",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-meituan",
+        "exp-jobbench",
+        "exp-xianyu"
+      ],
+      "skills": [
+        "产品与文档：需求调研与分析 · 竞品分析与选品建议 · PRD 需求文档 · 业务流程图与用例清单 · 功能迭代规划与排期跟进 · 原型方案（Axure / 墨刀 学习中，可快速上手）· XMind 业务架构",
+        "电商与运营：B 端需求对接 · SKU 梳理与商品结构优化 · 订单下达与交付履约全流程 · 营销活动策划与落地 · 用户及商家反馈梳理 · 私域社群分层与运营 SOP · 转化漏斗与 A/B 测试",
+        "数据与工具：Excel（数据透视表 / VLOOKUP / SUMIF）· SQL 基础查询 · 数据复盘报告与指标拆解 · 飞书 / 禅道 / Jira 任务登记 · DeepSeek / 豆包 等大模型与 Prompt 编写 · AI 辅助开发（Python / JS）"
+      ]
+    },
+    {
+      "id": "shein-pm",
+      "name": "SHEIN · 产品实习生（B端/中后台）",
+      "tpl": "c-ink",
+      "intent": "产品实习生（B端产品 · 需求文档 · 原型设计）",
+      "badge": "广州可到岗 · 可稳定实习 3 个月以上",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-meituan",
+        "exp-jobbench",
+        "exp-xianyu"
+      ],
+      "skills": [
+        "产品与文档：业务需求调研与分析 · PRD 需求文档撰写 · 业务流程图与用例清单 · 交互方案梳理 · 需求评审跟进 · 竞品分析报告 · XMind 业务架构 · Figma 低保真线框 · Axure 原型在学（可快速上手）",
+        "项目与交付：需求定义与流程拆解 · 开发 / 测试 / 上线全流程跟进 · 验收标准制定与功能测试 · 上线后运营与用户反馈迭代 · 跨团队（研发 / 设计 / 运营）协同推进 · 项目按期交付",
+        "数据与工具：Excel（数据透视表 / VLOOKUP / SUMIF）· SQL 基础查询 · 数据埋点设计与上线效果追踪 · A/B 测试与转化漏斗分析 · Claude / ChatGPT / DeepSeek 等 AI 工具 · Prompt 编写 · AI 辅助开发（Python / JS）"
+      ]
+    },
+    {
+      "id": "daoyiyun-aipm",
+      "name": "道一云 · AI产品实习生",
+      "tpl": "c-purple",
+      "intent": "AI 产品实习生（大模型应用 · Agent / RAG · 需求定义）",
+      "badge": "广州可到岗 · 可实习 6 个月（有转正机会）",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-edu",
+        "exp-jobbench",
+        "exp-xianyu"
+      ],
+      "skills": [
+        "AI 技术与应用：熟悉大模型 / Agent / RAG / 多模态 的能力边界与适用场景 · Prompt 工程与调优 · 扣子（Coze）智能体搭建 · AI 辅助开发（Python / JS）· 人机协同工作流设计",
+        "产品与文档：需求定义与拆解 · 方案设计与效果验证 · PRD 需求文档 · 产品评价体系与核心指标设计 · 产品交互与页面流程梳理 · 竞品与技术场景调研 · Figma 低保真线框 · Axure 原型在学",
+        "数据与增长：Excel（数据透视表 / VLOOKUP）· SQL 基础查询 · A/B 测试与行为漏斗分析 · 数据驱动迭代与增长优化 · 用户反馈与 AI 效果数据复盘 · 行业前沿动态跟进"
+      ]
+    },
+    {
+      "id": "quyixian-aipm",
+      "name": "曲一线 · AI产品经理助理（教育）",
+      "tpl": "c-blue",
+      "intent": "AI 产品经理助理（大模型应用 · 教育产品 · 需求设计）",
+      "badge": "成都本地 · 可实习 6 个月（可参加转正考核）",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-edu",
+        "exp-jobbench",
+        "exp-xianyu"
+      ],
+      "skills": [
+        "AI 与大模型：熟悉 ChatGPT / DeepSeek / Gemini 等主流模型特性与应用边界 · Prompt Engineering 与效果调优 · 扣子（Coze）智能体搭建 · AI 辅助工具提升工作效率 · AI 辅助开发（Python / JS）",
+        "产品与文档：一线零散需求收集与问题本质分析 · 解决方案输出与技术落地推动 · PRD 需求文档与操作手册撰写 · 上线前需求验收与研发修复跟进 · 用户反馈收集与优化方案 · 功能操作培训 · Axure / MasterGo / 墨刀（学习中，可快速上手）",
+        "教育与运营：教育行业社群运营经验 · 家长咨询需求沉淀（上千条）· 学员资料与课件分类归档 · 课程短视频剪辑与内容生产 · Excel（数据透视表 / VLOOKUP）· 数据复盘与调研报告"
+      ]
+    },
+    {
+      "id": "shangtuo-ops",
+      "name": "成都熵拓科技 · 运营实习生",
+      "tpl": "c-green",
+      "intent": "运营实习生（社区运营 · 内容运营 · AI 工具落地）",
+      "badge": "成都本地 · 可实习 3-6 个月（有转正机会）",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-edu",
+        "exp-xianyu",
+        "exp-douyin-knowledge"
+      ],
+      "skills": [
+        "内容与社区运营：选题策划与内容日历维护 · 图文 / 视频素材整理与归档 · 账号定位与发布运营 · 评论区互动与用户反馈收集 · 爆款选题方法论（前 3 秒钩子 + 悬念标题）· 视频剪辑与基础素材制作",
+        "AI 工具与 Prompt：DeepSeek / 豆包 / 通义千问 日常重度使用 · Prompt 编写与效果调优 · 扣子（Coze）智能体搭建 · AI 辅助调研与数据分析 · AI 图片处理与内容生产 · 标准化 AI 作业流程沉淀",
+        "数据与调研：Excel（数据透视表 / 基础图表 / 常用函数）· 外部 APP 与 KOL 调研 · 问卷设计与数据整理 · 调研报告撰写 · 转化漏斗与 A/B 测试 · 用户分层与私域运营 SOP"
+      ]
+    },
+    {
+      "id": "renren-game-pm",
+      "name": "人人游戏 · 产品实习生/产品助理",
+      "tpl": "c-blue",
+      "intent": "产品实习生 / 产品助理（C端 · 海外移动端）",
+      "badge": "广州可到岗 · 可实习 8 个月",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-edu",
+        "exp-jobbench",
+        "exp-xianyu"
+      ],
+      "skills": [
+        "产品与文档：需求挖掘与功能设计落地 · 竞品多方位调研与系统性分析 · 竞品调研报告输出 · 产品数据监测与异常定位 · AB 测试与效果验证 · 需求文档撰写 · Figma 低保真线框 · Axure 原型在学（可快速上手）",
+        "数据与分析：Excel（数据透视表 / VLOOKUP / 图表）· SQL 基础查询 · 用户行为与转化漏斗分析 · A/B 测试与数据驱动迭代 · 核心指标监控与归因",
+        "行业与工具：C端 / 社交 / 内容产品重度使用与拆解 · 海外移动端产品与体验研究 · AI 工具落地与 Prompt 调优 · AI 辅助开发（Python / JS）· 跨团队沟通与推动"
+      ]
+    },
+    {
+      "id": "tap4fun-op",
+      "name": "tap4fun · 产品运营实习生",
+      "tpl": "c-rose",
+      "intent": "产品运营实习生（私域运营 · 内容与用户增长）",
+      "badge": "可实习 3 个月以上",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-meituan",
+        "exp-resume-agent",
+        "exp-xianyu"
+      ],
+      "skills": [
+        "私域与社群运营：微信朋友圈 / 社群 / 私信全渠道内容触达 · 社群氛围营造与话题引导 · 用户互动维护与反馈收集 · 用户分层与差异化触达 · 拉新 / 复购 / 裂变活动执行",
+        "内容创作与生产：选题策划与内容日历维护 · 文案撰写与素材排版 · 配图与短视频制作剪辑 · 发布执行与效果追踪 · 爆款方法论（前 3 秒钩子 + 悬念标题）",
+        "数据与工具：Excel（数据透视表 / 常用函数）· 私域核心指标追踪（曝光 / 点击 / 互动 / 转化 / 留存）· 数据复盘与方法论 SOP 沉淀 · 在线协同文档与知识库 · AI 工具辅助内容生产（DeepSeek / 豆包 / 图片处理工作台）"
+      ]
+    },
+    {
+      "id": "liangzi-aipm",
+      "name": "量子矩阵 · AI产品实习生",
+      "tpl": "c-purple",
+      "intent": "AI 产品实习生（需求分析 · 项目协调 · 市场研究）",
+      "badge": "可实习 3 个月以上",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-edu",
+        "exp-jobbench",
+        "exp-xianyu"
+      ],
+      "skills": [
+        "AI 技术与应用：熟悉大模型 / Agent / RAG / 多模态的能力边界与适用场景 · Prompt 工程与效果调优 · 扣子（Coze）智能体搭建 · AI 辅助开发（Python / JS）· 持续跟进 AI 领域最新技术与产品动态",
+        "产品与文档：用户 / 客户 / 业务方需求调研与分析 · 需求文档与技术规格撰写 · 与前端 / 后端 / 测试 / UI 多方协作推进落地 · 项目进度跟进与按期交付保障 · 产品测试与质量把关 · 竞品分析与调研报告撰写",
+        "数据与工具：Excel（数据透视表 / VLOOKUP）· SQL 基础查询 · 用户反馈与效果数据复盘 · Axure / Sketch / Visio 等需求管理与原型工具（学习中，可快速上手）"
+      ]
+    },
+    {
+      "id": "bytedance-fde",
+      "name": "字节跳动 · FDE实习生-飞书",
+      "tpl": "c-ink",
+      "intent": "FDE 实习生（飞书 · AI 方案落地与客户交付）",
+      "badge": "可实习 3 个月以上",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-edu",
+        "exp-jobbench",
+        "exp-xianyu"
+      ],
+      "skills": [
+        "AI 方案搭建与落地：熟练运用 AI 工具与无代码 / 低代码平台搭建可直接演示、可投用的智能工作流 · AI 智能助手与自动化流程配置 · 大模型 / Agent / RAG 能力边界认知 · Prompt 工程与效果评测 · AI 辅助开发（Python / JS）",
+        "业务调研与资产沉淀：客户业务实地调研与痛点分析 · 业务流程梳理（手绘）· 复杂问题拆解为可执行步骤 · 使用指南（SOP）与演示模板沉淀 · 行业（电商 / 零售 / 本地生活）理解",
+        "表达与协作：技术方案通俗化讲解 · 跨团队（商务 / 产品 / 研发）沟通推进 · 图文与短视频内容创作 · 数据复盘 · Excel / SQL 基础"
+      ]
+    },
+    {
+      "id": "meituan-ai-mkt-pm",
+      "name": "美团 · AI营销产品实习生",
+      "tpl": "c-amber",
+      "intent": "AI 营销产品实习生（SaaS · 大模型应用）",
+      "badge": "成都本地 · 可实习 6 个月（每周 5 天）",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-meituan",
+        "exp-jobbench",
+        "exp-xianyu"
+      ],
+      "skills": [
+        "AI 工具与效果测评：熟练使用 ChatGPT / DeepSeek / 豆包 / 通义等主流 AI 产品 · 设计并撰写 Skill / Prompt 并对 AI 产出做效果测评 · 大模型与 Agent 能力边界 · 扣子（Coze）智能体搭建 · AI 辅助开发（Python / JS）",
+        "产品与文档：客户及业务侧需求收集与分析 · 协助功能设计与产品文档输出 · 与前端 / 后端 / 设计配合推进项目进度与质量 · 产品日常维护与功能使用指导",
+        "数据与分析：Excel（数据透视表 / VLOOKUP）· SQL 基础查询 · 数据收集整理与分析 · 指标监控与归因 · 用户反馈提炼（逻辑清晰 / 严谨细心）"
+      ]
+    },
+    {
+      "id": "oppo-biz-op",
+      "name": "OPPO · 产品运营实习生（商业化）",
+      "tpl": "c-green",
+      "intent": "产品运营实习生（商业化 · 数据与增长）",
+      "badge": "深圳可到岗 · 可实习 3 个月",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-meituan",
+        "exp-jobbench",
+        "exp-xianyu"
+      ],
+      "skills": [
+        "数据分析与归因：核心指标日常监控与数据分析 · 指标波动归因并输出结论 · 实验（A/B）设计与效果回收 · 异常波动排查与问题定位 · 排查流程与机制优化 · Excel（数据透视表 / VLOOKUP / 图表）· SQL 基础查询",
+        "运营与策略：增收策略梳理与落地推动 · 策略上线与迭代跟进 · 竞品分析与业务巡检 · 结构化分析报告输出 · 转化漏斗与用户行为分析 · 用户运营与私域 SOP",
+        "工具与协作：AI 工具与 Prompt 调优 · AI 辅助调研与数据整理 · 跨部门沟通协作 · 责任心强 / 工作严谨 · 快速学习新业务"
+      ]
+    },
+    {
+      "id": "xiaohongshu-ai-pm",
+      "name": "小红书 · 创新类AI产品实习生",
+      "tpl": "c-rose",
+      "intent": "创新类 AI 产品实习生（用户研究 · 需求设计）",
+      "badge": "深圳可到岗 · 可实习 3 个月",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-edu",
+        "exp-jobbench",
+        "exp-douyin-knowledge"
+      ],
+      "skills": [
+        "产品实践（Side Project）：独立完成 4 个 AI 产品从需求定义到上线的全流程 · 需求分析与产品方案设计 · 原型与交互流程梳理 · 上线验证与问题闭环 · 用户反馈驱动持续迭代 · 创意探索与快速验证",
+        "用户与市场研究：用户研究与竞品分析 · 行业调研与产品机会整理 · 用户问题梳理与优先级判断 · 数据与用户反馈效果评估 · 内容社区产品重度使用与拆解",
+        "AI 与工具：熟悉大模型 / Agent / RAG / 多模态的能力边界与适用场景 · Prompt 工程与效果调优 · 扣子（Coze）智能体搭建 · AI 辅助开发（Python / JS）· Excel / SQL 基础 · Figma 低保真线框"
+      ]
+    },
+    {
+      "id": "huolala-user-op",
+      "name": "货拉拉 · 用户运营（校招）",
+      "tpl": "c-amber",
+      "intent": "用户运营（用户生命周期 · 增长与复购）",
+      "badge": "深圳可到岗 · 应届校招",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-meituan",
+        "exp-resume-agent",
+        "exp-xianyu"
+      ],
+      "skills": [
+        "用户运营与增长：用户生命周期活动运营（拉新 / 复购 / 裂变）· 运营策略设计与落地推动 · 定期监控与复盘优化 · 用户分层与差异化策略 · 用户反馈收集与体验优化 · 社群与私域用户维护",
+        "用户与市场研究：品类市场与用户研究 · 从用户视角输出业务优化建议 · 新品类服务范围与商品管理策略 · 竞品调研与行业分析 · 问卷设计与数据整理 · 调研报告撰写",
+        "数据与分析：Excel（数据透视表 / VLOOKUP / 图表）· SQL 基础查询 · 数据分析与指标复盘 · 复购率 / GMV 等核心指标拆解 · A/B 测试与转化漏斗 · 目标意识强 / 主动性强"
+      ]
+    },
+    {
+      "id": "dewu-user-pm",
+      "name": "得物App · 用户产品经理（校招）",
+      "tpl": "c-ink",
+      "intent": "用户产品经理（用户端产品 · PRD · 数据驱动）",
+      "badge": "专业不限 · 应届校招",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-meituan",
+        "exp-jobbench",
+        "exp-xianyu"
+      ],
+      "skills": [
+        "产品与文档：用户端产品功能设计与迭代 · 高质量产品需求文档（PRD）撰写 · 原型与交互方案梳理 · 协同设计 / 研发 / 测试推进功能落地 · 对上线效果负责",
+        "用户与市场洞察：用户调研与行为分析 · 竞品分析 · 年轻用户需求洞察与体验优化点发现 · 从用户视角思考问题 · 电商 / 社区类产品重度使用与理解",
+        "数据驱动与工具：核心指标跟踪（留存 / 转化 / 使用时长 / 满意度）· 以数据驱动产品决策与迭代 · Excel（数据透视表 / VLOOKUP）· SQL 基础查询 · A/B 测试与转化漏斗 · AI 工具与 Prompt 调优"
+      ]
+    },
+    {
+      "id": "ecoflow-pm",
+      "name": "正浩创新 · 产品经理（校招）",
+      "tpl": "c-blue",
+      "intent": "产品经理（电商平台 · 需求分析 · 数据驱动）",
+      "badge": "专业不限 · 应届校招",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-meituan",
+        "exp-jobbench",
+        "exp-xianyu"
+      ],
+      "skills": [
+        "产品设计与迭代：电商平台方向产品设计与迭代（商家端 / 营销工具 / C端导购 / 物流履约 / 增长）· 用户与商家需求深入理解 · 产品方案输出与落地推动 · 原型与交互流程梳理 · 协同运营 / 研发 / 设计高效推进",
+        "电商与业务理解：电商全流程运营经验（SKU 梳理 / 供应链对接 / 售前售后闭环）· 商品结构优化与选品建议 · 店铺独立操盘与转化漏斗 · 商家 / 用户双向视角 · 营销活动策划与执行",
+        "数据与工具：以数据分析发现业务问题并优化体验 · Excel（数据透视表 / VLOOKUP / 图表）· SQL 基础查询 · A/B 测试与数据复盘 · AI 工具落地（Prompt 调优 / AI 辅助开发 / 图片处理工作台耗时降低 50%）"
+      ]
+    },
+    {
+      "id": "mobokes-aipm",
+      "name": "墨泊可士 · AI产品经理（可转正）",
+      "tpl": "c-purple",
+      "intent": "AI 产品经理（用户调研 · AI 产品设计与迭代）",
+      "badge": "深圳可到岗 · 可实习 3 个月（可转正）",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-edu",
+        "exp-jobbench",
+        "exp-xianyu"
+      ],
+      "skills": [
+        "AI 产品设计与迭代：用户需求调研与用户行为分析 · 用户反馈与数据收集整理 · AI 产品需求分析 / 设计与开发协助 · 产品功能优化与迭代 · 产品设计支持与效果验证",
+        "AI 技术与应用：熟悉大模型 / Agent / RAG / 多模态的能力边界与适用场景 · Prompt 工程与效果调优 · 扣子（Coze）智能体搭建 · AI 辅助开发（Python / JS）· 人机协同工作流设计",
+        "数据与工具：Excel（数据透视表 / VLOOKUP）· SQL 基础查询 · 用户反馈与效果数据复盘 · 竞品与场景调研 · 团队协作沟通 · 快速学习新工具"
+      ]
+    },
+    {
+      "id": "world-saas-pm",
+      "name": "成都你的世界 · 海外SaaS产品实习生",
+      "tpl": "c-blue",
+      "intent": "产品实习生（海外 SaaS · 用户与界面体验）",
+      "badge": "成都本地 · 可实习 6 个月（每周 5 天）",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-edu",
+        "exp-jobbench",
+        "exp-xianyu"
+      ],
+      "skills": [
+        "产品设计与体验优化：产品功能规划与设计参与 · 用户界面与体验设计探索 · 产品功能逻辑设计与流程优化 · 需求/创意提出与方案讨论 · 产品易用性与用户满意度提升",
+        "用户研究与数据分析：用户行为数据分析 · 用户反馈收集与需求提炼 · 市场调研与产品优化建议 · 竞品分析 · 从数据为产品迭代提供支撑 · 逻辑思维与复杂问题拆解",
+        "AI 与工具：主流 AI 工具（DeepSeek / 豆包 / ChatGPT）日常重度使用 · Prompt 编写与效果调优 · 扣子（Coze）智能体搭建 · AI 辅助开发（Python / JS）· Excel / SQL 基础 · 跨团队沟通与协作"
+      ]
+    },
+    {
+      "id": "mycos-b2b-pm",
+      "name": "麦可思数据科技 · 产品实习生（B端+SaaS）",
+      "tpl": "c-ink",
+      "intent": "产品实习生（B 端 SaaS · 原型与 PRD）",
+      "badge": "成都本地 · 可实习 4-5 个月（每周 4-5 天）",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-meituan",
+        "exp-jobbench",
+        "exp-xianyu"
+      ],
+      "skills": [
+        "产品设计与文档：画原型与撰写 PRD · 从想法到文档、做到漂亮且好用 · 业务需求收集与可落地方案梳理 · 产品手册与用户手册撰写 · 复杂功能讲清楚的能力 · 产品方向输入",
+        "项目与交付：跟进开发 / 测试 / 上线全流程 · 参与验收与复盘 · 看到自己设计的功能被用起来 · 竞品分析与分析报告输出 · 逻辑清晰、把模糊问题拆成可执行步骤",
+        "工具与协作：Figma 低保真线框 · Axure / 墨刀 原型在学（可快速上手）· XMind 业务架构 · Office / Excel · AI 工具落地与 Prompt 调优 · AI 辅助开发（Python / JS）· 主动确认需求与同步进度"
+      ]
+    },
+    {
+      "id": "zhonghe-pm",
+      "name": "众合云科 · 产品经理实习生",
+      "tpl": "c-purple",
+      "intent": "产品经理实习生（B端 · 需求管理 · AI 应用）",
+      "badge": "成都本地 · 可实习 6 个月（每周 5 天）",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-edu",
+        "exp-jobbench",
+        "exp-xianyu"
+      ],
+      "skills": [
+        "需求与产品管理：业务需求与用户反馈的收集、清洗、归类 · 需求优先级判断与转译 · 产品文档维护与版本对齐 · 会议纪要与结论沉淀 · 项目进度日常跟踪与提醒 · 参与验收与上线反馈归档",
+        "数据与可视化：基础取数与数据核对 · 数据简单可视化 · 以数据校验结论、不采信未经验证的结果 · 竞品 / 用户 / 行业资料调研汇总 · Excel（数据透视表 / VLOOKUP）· SQL 基础查询",
+        "AI 应用与判断：把 AI 当生产工具而非问答玩具 · 能识别 AI 输出的错误 / 口径偏差并交叉验证 · Prompt 编写与效果调优 · 扣子（Coze）智能体搭建 · AI 辅助开发（Vibe Coding）· 遇到卡点先反馈、缺信息先发问"
+      ]
+    },
+    {
+      "id": "bytedance-fde-2",
+      "name": "字节跳动 · FDE前沿部署工程师-飞书商业化",
+      "tpl": "c-ink",
+      "intent": "FDE 实习生（飞书 · AI 方案落地与客户交付）",
+      "badge": "成都本地 · 可实习 5 个月（ByteIntern 有转正）",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-edu",
+        "exp-jobbench",
+        "exp-xianyu"
+      ],
+      "skills": [
+        "AI 方案搭建与落地：熟练运用飞书类 AI 产品能力（智能助手 / 自动化工作流 / 多维表格等无代码低代码工具）· 动手配置并搭建可直接演示、直接投用的解决方案（Demo）· 大模型 / Agent / RAG 能力边界认知 · Prompt 工程与效果评测 · AI 辅助开发（Python / JS）",
+        "业务调研与资产沉淀：客户业务实地调研与痛点分析 · 业务流程梳理（手绘）· 复杂问题拆解为可执行步骤 · 「使用指南（SOP）+ 演示模板」沉淀 · 行业（制造 / 零售 / 电商 / 餐饮）理解 · 对客沟通与非技术人员讲解",
+        "表达与协作：把晦涩技术方案用通俗语言讲给非技术人员 · 跨团队（商务 / 渠道 / 产品 / 研发）协作推进 · 图文与短视频内容创作 · 数据复盘 · Excel / SQL 基础"
+      ]
+    },
+    {
+      "id": "aspire-data-pm",
+      "name": "卓望公司 · 产品实习生（数据产品）",
+      "tpl": "c-green",
+      "intent": "产品实习生（B端数据产品 · 原型 · PRD）",
+      "badge": "广州可到岗 · 可实习 3 个月以上（每周≥4 天）",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-edu",
+        "exp-jobbench",
+        "exp-xianyu"
+      ],
+      "skills": [
+        "产品设计与文档：独立产出后台原型与 PRD · 后台看板 / 审批页 / BI 数据看板 / 智能问答页设计 · 输出流程图与需求文档 · 多维度统计分析看板需求梳理 · 操作手册与汇报材料整理 · 需求迭代与 bug 跟进",
+        "业务与数据思维：梳理业务指标、设计多维度统计口径 · 业务需求调研与角色区分（员工 / 管理者 / 领导多角色需求）· 微服务 / 数据看板基础逻辑 · AI 场景梳理（工单清洗 / 自然语言查询 / 合规预警 / 专家匹配）",
+        "工具与协作：Figma 低保真线框 · Axure / 墨刀 在学（可快速上手）· Excel / PPT 熟练 · SQL 基础 · 跨团队高效沟通与项目进度主动推进 · AI 工具落地与 Prompt 调优 · AI 辅助开发（Python / JS）"
+      ]
+    },
+    {
+      "id": "eci-ai-assist",
+      "name": "ECI创思立信 · AI产品助理（本地化）",
+      "tpl": "c-amber",
+      "intent": "AI 产品助理（业务翻译 · Prompt 调优 · 自动化工具）",
+      "badge": "成都 / 沈阳 / 北京可到岗 · 应届或在校",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-edu",
+        "exp-jobbench",
+        "exp-xianyu"
+      ],
+      "skills": [
+        "AI 工具与自动化：熟练调用各大 LLM API · 面向业务痛点开发自动化小工具与数据处理节点 / 工作流 · Prompt 编写与持续调优 · AI 辅助开发（Python / JS）· 大语言模型（LLM）基本原理与 AI 底层技术认知 · 工具效果评测与闭环升级",
+        "业务翻译与需求拆解：深入业务方沟通、听懂「弦外之音」· PRD 撰写 · 需求文档与验收标准 · 业务流程梳理（手绘）· 把主观反馈拆解为可执行逻辑 · 引导业务方理解 AI 系统的逻辑与边界 · 从反馈中定位优化路径",
+        "数据与协作：Excel / SQL 基础 · Python 基础脚本 · 数据预处理 · 通俗语言讲解技术逻辑 · 自我驱动与抗挫能力 · 语言 / 本地化兴趣"
+      ]
+    },
+    {
+      "id": "tsintergy-aipm",
+      "name": "清能互联科技 · AI产品实习生（B端）",
+      "tpl": "c-blue",
+      "intent": "AI 产品实习生（B端产品 · 需求文档 · 原型）",
+      "badge": "广州可到岗 · 可实习 6 个月（可全勤·有转正）",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-edu",
+        "exp-jobbench",
+        "exp-xianyu"
+      ],
+      "skills": [
+        "产品设计与文档：能读懂产品原型与流程 / 交互设计稿，理解需求落地链路 · 定义 / 设计 / 推进全流程参与 · 需求文档（PRD）撰写 · 原型设计到需求上传禅道、梳理功能数据字段并交付研发 · 配合完成测试文档撰写 · 产品测试与问题跟进",
+        "业务理解与分析：关注业务公有数据与产品数据并做学习分析 · 主动提出自己的观点与见解 · 竞品与行业资料调研 · 数据分析与指标拆解 · 以数据支撑产品迭代判断 · 学习能力与逻辑分析能力强",
+        "工具与协作：Axure / 墨力 / Visio / XMind 等产品设计工具（学习中，可快速上手）· Excel（数据透视表 / VLOOKUP）· SQL 基础 · AI 工具落地与 Prompt 调优 · AI 辅助开发（Python / JS）· 良好沟通与文档撰写能力"
+      ]
+    },
+    {
+      "id": "aofei-aipm",
+      "name": "广州奥飞文化传播 · AI产品助理（27届）",
+      "tpl": "c-rose",
+      "intent": "AI 产品助理（智能体落地 · 原型搭建 · 需求文档）",
+      "badge": "广州可到岗 · 在校 / 应届",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-edu",
+        "exp-jobbench",
+        "exp-xianyu"
+      ],
+      "skills": [
+        "AI 智能体与搭建：借助 Dify / Coze 等平台完成 AI 工作流原型搭建与验证 · 独立搭建过可运行 AI 工作流作品 · 智能体落地需求收集与基础需求调研报告 · AI 产品开发到上线的全流程跟进 · 测试与用户反馈收集、迭代优化清单整理",
+        "产品与文档：业务场景下需求拆解 · 把模糊的业务场景转化为清晰的 AI 产品任务 · 原型图与需求文档撰写 · 跟踪国内外大模型 / AI Agent 最新技术动态、输出行业资讯简报 · 产品内部培训材料制作",
+        "技术与协作：Python / JavaScript 基础语法 · 提示词工程 · 多角色协作中准确传递产品需求 · 主动跟进项目进度 · AI 作品集与个人项目经验"
+      ]
+    },
+    {
+      "id": "daoyiyun-aipm-2",
+      "name": "道一云 · AI产品实习生（广州）",
+      "tpl": "c-purple",
+      "intent": "AI 产品实习生（大模型应用 · Agent / RAG · 数据驱动）",
+      "badge": "广州可到岗 · 可实习 6 个月（有转正机会）",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-edu",
+        "exp-jobbench",
+        "exp-xianyu"
+      ],
+      "skills": [
+        "AI 产品规划与落地：挖掘场景增量价值 · 完成需求定义、方案设计与效果验证 · 保障产品迭代闭环 · 了解大模型 / Agent / RAG / 多模态等 AI 技术特性与适用场景 · 评估业务适配性配合技术团队落地",
+        "产品体验与增长：优化 AI 产品交互体验 · 跟进智能交互设计 · 搭建产品评价体系 · 依托核心指标量化优化用户体验 · 产品数据迭代与增长优化 · 配合开展 A/B 测试、行为与漏斗分析、以数据驱动迭代",
+        "工具与协同：熟练使用各类 AI 工具 · 擅长借助工具拆解问题、梳理方案 · 人机协同思维 · 基础产品思维与同理心 · 需求拆解与方案设计 · AI 辅助独立搭建产品原型（优先）· 行业前沿动态跟进"
+      ]
+    },
+    {
+      "id": "huawei-ai-assist",
+      "name": "华为 · AI产品助理",
+      "tpl": "c-ink",
+      "intent": "AI 产品助理（AI 应用落地 · 需求梳理 · 工具搭建）",
+      "badge": "可实习 3 个月以上",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-edu",
+        "exp-jobbench",
+        "exp-xianyu"
+      ],
+      "skills": [
+        "AI 智能体与原型：借助 Dify / Coze 等平台完成简单 AI 工作流的原型搭建与验证 · 能读懂需求文档与原型图，理解需求到落地的完整链路 · 独立搭建过可运行 AI 工作流作品 · AI 产品开发 / 测试 / 上线全流程跟进 · 收集测试与用户反馈、整理迭代优化清单",
+        "需求与文档：业务场景下 AI 智能体落地需求收集 · 配合产品经理完成市场调研与用户需求整理 · 输出基础需求调研报告 · 把模糊业务场景转化为清晰 AI 产品任务 · AI 产品内部培训材料制作 · 行业资讯简报输出",
+        "技术与协作：Python / JavaScript 基础语法（可完成简单脚本调试与数据处理）· 提示词工程 · 大模型与 AI Agent 技术动态跟进 · 多角色协作中准确传递产品需求 · 逻辑思维清晰 · 主动跟进项目进度"
+      ]
+    },
+    {
+      "id": "zhaopin-overseas-pm",
+      "name": "智联招聘 · 海外产品实习生",
+      "tpl": "c-green",
+      "intent": "产品实习生（海外产品 · 用户与体验设计）",
+      "badge": "可实习 6 个月（每周 ≥4 天）",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-edu",
+        "exp-jobbench",
+        "exp-xianyu"
+      ],
+      "skills": [
+        "产品设计与体验：参与海外产品功能规划、设计与开发过程 · 提供创意和建议 · 用户界面与用户体验设计的探索和优化 · 产品功能逻辑设计与流程优化 · 保障产品易用性与用户满意度 · 快速理解与分析复杂问题",
+        "用户研究与数据：通过市场研究、竞品分析和用户反馈为优化提供意见 · 分析用户行为与数据、为改进提供数据支持 · 对用户体验和界面设计有一定了解、能提出优化建议 · 对社交产品有热情、了解国际社交产品最新趋势",
+        "内容与工具：图文与短视频内容创作（全流程）· 英文项目文档的读写能力（英语学习中）· AI 工具落地与 Prompt 调优 · 扣子（Coze）智能体搭建 · Excel / SQL 基础 · 跨团队沟通与协作"
+      ]
+    },
+    {
+      "id": "anzheng-aiprod",
+      "name": "四川安正集团 · AI产品运营实习生",
+      "tpl": "c-amber",
+      "intent": "AI产品运营实习生（AI 工具落地 · 内容制作 · 知识库建设）",
+      "badge": "可实习 6 个月（每周 ≥4 天）",
+      "proof": "主动发现业务卡点并用 AI 落地成工具（耗时降低 50%）· 独立开发 2 个可运行 AI 应用 · 从 0 跑通内容服务变现",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-edu",
+        "exp-xianyu",
+        "exp-douyin-knowledge"
+      ],
+      "skills": [
+        "AI 辅助开发：用 AI 辅助开发前端界面与网站（HTML / CSS / JavaScript）· Python 基础脚本 · Prompt 工程与 AI 工具选型测评 · 扣子（Coze）智能体搭建 · 大模型 API 调用与产出校验",
+        "内容策划与制作：宣传物料与使用说明撰写 · 图文与短视频全流程制作 · 从 0 起号做知识科普内容 · 产品演示材料制作 · 图片素材处理",
+        "客户交付与知识库：PRD 撰写 · 业务流程梳理（手绘）· Figma 低保真线框 · FAQ 与使用说明整理 · 知识库搭建与维护 · 按实际问答校验迭代 · 跨团队推进"
+      ]
+    },
+    {
+      "id": "panghu-pm-assist",
+      "name": "胖虎科技 · 产品助理实习生",
+      "tpl": "c-purple",
+      "intent": "产品助理实习生（AI 工具落地 · 需求整理 · 流程自动化）",
+      "badge": "成都本地 · 可实习 6 个月（每周 ≥4 天）",
+      "proof": "用 AI 把 2 小时手工流程压到 1 小时内 · 独立交出 2 个可运行的 AI 工具 · 习惯把杂乱信息整理成表与 SOP",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-edu",
+        "exp-jobbench",
+        "exp-xianyu"
+      ],
+      "skills": [
+        "AI 工具与自动化：Prompt 工程与提示词迭代 · 扣子（Coze）智能体搭建 · 大模型 API 调用与产出校验 · 用 AI 辅助开发小工具（Python / JS 基础）· ChatGPT / Claude / Gemini / DeepSeek 等主流模型日常使用",
+        "产品基础工作：需求收集与用户调研 · 竞品分析 · 需求文档与业务流程梳理 · 交付纪要与 FAQ 沉淀 · Excel 数据整理（VLOOKUP / 数据透视表 / 台账归档）",
+        "落地与协作：把杂乱信息整理成结构化文档与表格 · 跟进事项从「大概能做」到「真正跑通」 · 跨部门与外部客户推进 · 内容物料制作（图文 / 短视频 / 使用说明）"
+      ]
+    },
+    {
+      "id": "xiaoniu-aigc-template",
+      "name": "小牛互联 · AIGC内容模板设计实习生",
+      "tpl": "c-rose",
+      "intent": "AIGC 内容模板设计实习生（Prompt 优化 · 视频模板 · AI 内容产出）",
+      "badge": "成都本地 · 可实习 3 个月以上（每周 5 天）",
+      "proof": "Prompt 工程 + AI 图像 / 视频工具实操 · 独立搭过批量素材处理工作台（耗时降低 50%）· 从 0 跑通内容服务变现",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-edu",
+        "exp-xianyu",
+        "exp-douyin-knowledge"
+      ],
+      "skills": [
+        "AIGC 工具与 Prompt：即梦 / 可灵等主流 AI 视频与图像生成工具实操 · Prompt 编写与迭代优化 · 用 AI 工具批量产出并筛选内容资源 · 大模型日常使用（ChatGPT / DeepSeek / 豆包）",
+        "视频与内容制作：短视频选题与脚本 · 剪辑（剪映，含蒙版 / 关键帧）· 字幕与节奏处理 · 封面与图文素材制作 · 素材批量处理（用 AI 辅助开发过图片分类工作台）",
+        "内容运营与复盘：账号冷启动与内容定位 · 爆款结构拆解与选题公式 · 数据复盘驱动内容迭代 · 素材归档与复用（Excel 台账）"
+      ]
+    },
+    {
+      "id": "xiaoduo-aipm",
+      "name": "晓多科技 · AI产品经理实习生",
+      "tpl": "c-blue",
+      "intent": "AI产品经理实习生（Agent 策略 · Prompt 调优 · 效果评测）",
+      "badge": "成都本地 · 可实习 6 个月（每周 5 天）",
+      "proof": "搭过可运行的扣子（Coze）Agent · 用 AI 让图片处理耗时降低 50% · 有 B 端电商一线经验",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-edu",
+        "exp-jobbench",
+        "exp-xianyu"
+      ],
+      "skills": [
+        "AI 与 Agent：扣子（Coze）智能体搭建与对话流程设计 · Prompt 工程与提示词迭代 · 大模型 API 调用与产出校验 · 熟悉 ChatGPT / Claude / 豆包 / DeepSeek 等工具 · 理解 RAG / 工具调用 / 上下文窗口的能力边界",
+        "产品与数据：需求分析与竞品调研 · 业务规则梳理与流程设计 · 评测维度与 Bad Case 台账设计 · Excel 数据清洗与透视表 · SQL 基础查询 · 业务流程图与需求文档撰写",
+        "业务与协作：B 端电商全流程（SKU / 订单 / 交付履约）· 一线用户咨询与 VOC 需求沉淀 · 转化漏斗与数据复盘 · 跨团队推进与交付履约"
+      ]
+    },
+    {
+      "id": "mobi-ai-agent",
+      "name": "成都莫比矩阵 · AI Agent 实习（AI Native 团队）",
+      "tpl": "c-green",
+      "intent": "AI原生产品开发实习生（AI Agent · MCP Skill 工具链）",
+      "badge": "成都本地 · 每周 4 天可到岗 · 可实习 3 个月以上",
+      "proof": "独立交付多个可运行 AI 产品 · 把手工流程做成自动化工具 · 可现场演示并过一遍架构",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-edu",
+        "exp-resume-agent",
+        "exp-xianyu"
+      ],
+      "skills": [
+        "AI 与 Agent：Coze 智能体搭建与对话流程设计 · Prompt 工程与提示词迭代 · 大模型 API 调用与产出校验 · Claude / Cursor / DeepSeek / WorkBuddy 工作流实操",
+        "工程与交付：Python / JS 独立写脚本（代码在私有仓库，可现场过架构与演示）· 本地服务与前后端联调 · Git 版本管理与迭代记录 · 从需求定义到上线独立走完一个工具",
+        "产品与验证：需求拆解与验收标准定义 · Bad Case 台账与人工复核 · Demo 制作与现场演示 · 快速试错与迭代"
+      ]
+    },
+    {
+      "id": "lemanduo-aipm",
+      "name": "乐曼多 · AI产品实习生",
+      "tpl": "c-purple",
+      "intent": "AI产品实习生（AI Creative Tools · AI Video / Image）",
+      "badge": "可全职实习 6 个月",
+      "proof": "AI 产品重度用户 · 多个可运行 AI 产品 · 从 0 跑通内容服务变现",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-edu",
+        "exp-jobbench",
+        "exp-xianyu"
+      ],
+      "skills": [
+        "AI 产品与工具：ChatGPT / Claude / Cursor · Prompt 工程 · AI Video / Image 工具横评 · 扣子智能体",
+        "产品设计：需求拆解与验收标准定义 · 产品原型与流程设计 · 竞品调研与体验横评 · Bad Case 台账与迭代复盘",
+        "内容与落地：选题→文案→剪辑→发布→复盘全链路 · 从 0 起号做知识科普内容 · 业务语言到生产工单的转译"
+      ]
+    },
+    {
+      "id": "hongtu-aipm",
+      "name": "宏图智能 · AI产品实习生",
+      "tpl": "c-amber",
+      "intent": "AI产品实习生（B端产品 · 市场调研与竞品分析）",
+      "badge": "成都本地 · 可实习 3 个月（每周 4 天）",
+      "proof": "多个可运行 AI 产品 · 写过完整验收标准与操作 SOP · 图片处理耗时降低 50%",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-edu",
+        "exp-jobbench",
+        "exp-xianyu"
+      ],
+      "skills": [
+        "AI 与数据：大模型原理与 Prompt 工程 · 模型输出评测与 Bad Case 台账 · 数据埋点与转化漏斗复盘 · Excel 数据分析",
+        "产品设计：需求文档（PRD）与用户故事撰写 · 竞品分析与市场调研 · 原型设计（Figma 低保真线框） · 验收标准定义",
+        "协作与交付：用户反馈收集与需求提炼 · 跨角色推进（研发/测试/设计） · 项目进度跟踪与风险上报"
+      ]
+    },
+    {
+      "id": "diou-aipd",
+      "name": "帝欧水华 · AI产品技术实习生",
+      "tpl": "c-blue",
+      "intent": "AI产品技术实习生（AI 全流程研发 · 智能体与工作流）",
+      "badge": "成都本地 · 可实习 6 个月（每周 4 天以上）",
+      "proof": "用 AI 辅助编码交付多个可运行产品 · 会 Python / JS 写脚本 · 图片处理耗时降低 50%",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-edu",
+        "exp-jobbench",
+        "exp-xianyu"
+      ],
+      "skills": [
+        "AI 与 Agent：Claude Code / Cursor 协作编程 · 扣子智能体 · Prompt 工程 · 了解 RAG / 知识库 / 工作流",
+        "研发与交付：Git 版本管理与迭代记录 · Python 服务与本地部署 · 需求到可运行工具交付（0 行手写）",
+        "业务与落地：PRD 撰写 · 需求文档与验收标准 · 业务流程梳理（手绘）· Figma 低保真线框 · 业务语言到技术方案转译 · 跨角色协作 · 效果复盘"
+      ]
+    },
+    {
+      "id": "process",
+      "name": "流程管理 / 运营管理",
+      "tpl": "c-blue",
+      "intent": "运营管理（流程方向）/ 流程管理",
+      "badge": "可实习 6 个月",
+      "proof": "独立沉淀 2 套可执行 SOP 流水线，把手工流程固化成系统工具；实习期独立对接 B 端客户并推进交付全流程；主动发现手工卡点并推动工具化（耗时降低 50%）",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-meituan",
+        "exp-resume-agent",
+        "exp-xianyu"
+      ],
+      "skills": [
+        "流程与制度：业务流程梳理与 SOP 沉淀 · 制度文档 / 操作手册撰写 · 关键控制节点与验收标准定义",
+        "运营机制：目标拆解与过程跟踪 · 数据台账与复盘报告 · 跨部门协作推进（产品 / 研发 / 交付 / 商务）",
+        "AI 工具：WorkBuddy · 扣子（Coze）智能体 · DeepSeek · AI 辅助开发（Python / JS）· 表格与流程自动化"
+      ]
+    },
+    {
+      "id": "ba",
+      "name": "需求分析 / 产品助理",
+      "tpl": "c-blue",
+      "intent": "需求分析（产品方向）/ 产品助理",
+      "badge": "可提前实习 · 一周内可面试 · 到岗快",
+      "proof": "海艺实习期间把 B 端客户诉求转译为可执行工单并跟进交付闭环；主动发现 2 小时手工流程卡点并推动做成系统工具（耗时降低 50%）；独立搭过把模糊需求拆成量化规则的 AI 智能体",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-meituan",
+        "exp-resume-agent",
+        "exp-xianyu"
+      ],
+      "skills": [
+        "需求分析：客户访谈与需求挖掘 · 业务需求转译为可执行工单 / 规则 · 需求文档与验收标准撰写",
+        "产品协作：业务流程与界面原型梳理 · 需求对齐与跨部门推进（客户 / 设计 / 开发 / 交付）· 上线验收与复盘",
+        "AI 与数据：AI 工具（WorkBuddy / Coze / DeepSeek）· Excel 数据整理与复盘 · SQL 基础查询"
+      ]
+    },
+    {
+      "id": "gzy-seo",
+      "name": "广州光锥元 · 运营专员（AI产品 SEO/GEO增长）",
+      "tpl": "c-blue",
+      "intent": "AI 产品运营（实习 · 可转正）",
+      "badge": "广州可到岗 · 可实习 6 个月",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-edu",
+        "exp-xianyu",
+        "exp-douyin-knowledge"
+      ],
+      "skills": [
+        "内容与搜索：关键词调研与标题优化 · 落地页 A/B 测试 · 曝光→点击→转化漏斗复盘 · 图文 / 短视频内容生产",
+        "AI 与效率：AI 辅助内容生产（WorkBuddy / Coze / DeepSeek）· 智能体搭建与 Prompt 调试 · Python / JS 工具落地",
+        "数据与运营：Excel（VLOOKUP / 数据透视表）· SQL 基础查询 · 数据台账与复盘报告 · 社群运营 SOP"
+      ],
+      "proof": "把闲鱼店铺的标题与详情页当搜索资产来做：点击率 5%→12%、月曝光 +300%；主动发现 2 小时手工素材流程并做成工具（耗时降低 50%）；用 AI 批量产出可分发内容"
+    },
+    {
+      "id": "homan-pm",
+      "name": "霍曼科技 · 产品经理实习生（智能宠物硬件）",
+      "tpl": "c-green",
+      "intent": "AI 产品实习生",
+      "badge": "广州可到岗 · 5天/周全勤 · 可实习 3 个月以上",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-edu",
+        "exp-jobbench",
+        "exp-xianyu"
+      ],
+      "skills": [
+        "产品基本功：需求拆解与优先级排序 · PRD / 用户故事撰写 · 竞品分析与用户调研 · 用户反馈归因",
+        "AI 与流程：LLM / Agent 工作流搭建（Coze · WorkBuddy）· Prompt 工程 · 自动化流程设计与验收口径",
+        "数据与协作：Excel（数据透视表 / VLOOKUP）· SQL 基础查询 · 结构化调研报告 · 跨部门对接与研发跟进"
+      ],
+      "proof": "独立搭过 Agent 与自动化工作流（2 小时 → 1 小时内）· 写过 8 节完整 PRD · 做过宠物类目竞品调研"
+    },
+    {
+      "id": "yunlan-pm",
+      "name": "云览科技 · 浏览器产品经理（AI增长）",
+      "tpl": "c-blue",
+      "intent": "AI 产品实习生",
+      "badge": "成都可到岗 · 可长期实习至毕业",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-edu",
+        "exp-jobbench",
+        "exp-xianyu"
+      ],
+      "skills": [
+        "AI 与 Agent 落地：把业务流程拆成「看数据→找问题→定策略→出结果」的可执行链路 · Agent 与工作流编排（Coze / WorkBuddy）· Prompt 设计与迭代 · 工具调用与上下文窗口的能力边界",
+        "产品与验证：需求拆解与验收口径定义 · 评分卡与指标口径设计 · 效果对比与 Bad Case 台账 · 人工复核机制（AI 输出必须可控制、可评估）",
+        "数据与协作：Excel（数据透视表 / VLOOKUP）· SQL 基础查询 · 数据台账与复盘 · Python / JS 脚本与 HTML-CSS 页面 · 愿学 Google / Meta 投放机制"
+      ],
+      "proof": "独立做过 Agent 与 AI 应用 · 把手工流程重构成 AI 流水线（2h→1h 内）· 高频深度使用大模型"
+    },
+    {
+      "id": "touyun-baipm",
+      "name": "透云科技 · B端 AI 产品",
+      "tpl": "c-purple",
+      "intent": "AI 产品实习生",
+      "badge": "可实习 6 个月 · 每周 5 天可到岗",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-edu",
+        "exp-resume-agent",
+        "exp-xianyu"
+      ],
+      "skills": [
+        "AI 输出质量：AI 输出评估口径与人工复核机制 · Bad Case 记录与差异归因 · Prompt 设计与迭代优化 · Agent / RAG 的能力边界认知",
+        "B 端与文档：客户非标需求 → 结构化文档（SKU / 材质 / 数量 / 交付期）· 需求文档 / 操作规范撰写 · 业务流程梳理",
+        "数据与工具：Excel（数据透视表 / 函数 / 数据清洗）· SQL 基础查询 · Python 数据处理 · HTML/CSS 简单页面 · Figma 低保真线框 · Axure 在学（可快速上手）"
+      ],
+      "proof": "做过 AI 输出的评估口径与人工复核 · 把非标客户诉求结构化提炼 · 会 Python 与 HTML/CSS"
+    },
+    {
+      "id": "train-op",
+      "name": "培训运营专员（2027届校招）",
+      "tpl": "c-amber",
+      "intent": "培训运营专员",
+      "badge": "可提前实习 · 一周内可面试 · 到岗快",
+      "pick": [
+        "exp-edu",
+        "exp-haiyi-ecom",
+        "exp-jobbench",
+        "exp-xianyu"
+      ],
+      "skills": [
+        "培训交付：需求调研与访谈 · 方案策划与组织实施 · 效果跟踪与复盘 · 客户业务场景理解",
+        "材料与内容：课程方案 / 执行手册 / 白皮书撰写 · 海报 / H5 / 推文 / 短视频制作 · PPT 与版式审美",
+        "AI 与数据：扣子（Coze）/ WorkBuddy 搭智能体 · AI 辅助资料归类与台账 · Excel 台账与数据复盘"
+      ],
+      "proof": "教培一线日均 50+ 条咨询并沉淀需求库 · 独立修订 2 份政策白皮书 · 培训材料与台账都做成模板"
+    },
+    {
+      "id": "process-op",
+      "name": "运营专员（2027届校招 · 运营管理方向）",
+      "tpl": "c-blue",
+      "intent": "运营专员（运营管理 / 流程方向）",
+      "badge": "可提前实习 · 一周内可面试 · 到岗快",
+      "pick": [
+        "exp-haiyi-ecom",
+        "exp-meituan",
+        "exp-fridge-workbench",
+        "exp-xianyu"
+      ],
+      "skills": [
+        "流程与制度：业务流程梳理与关键控制节点定义 · SOP / 制度文档 / 操作手册撰写 · 断点识别与优化闭环",
+        "运营机制：目标拆解与过程跟踪 · 数据台账与复盘报告 · 跨部门协作推进（产品 / 研发 / 交付 / 商务）",
+        "AI 工具：WorkBuddy · 扣子（Coze）智能体 · DeepSeek · AI 辅助开发（Python / JS）· 表格与流程自动化"
+      ],
+      "proof": "5 个手工环节改造成系统工具（2 小时 → 1 小时内）· 从 0 搭过用户分层规则与 SOP · 目标达成 103%"
+    }
+  ]
+}

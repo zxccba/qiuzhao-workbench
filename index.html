@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>秋招工作台</title>
+<link rel="stylesheet" href="assets/style.css?v=0.22.0">
+<script>
+/* 示例数据兜底开关
+   真正的开关是访客在首屏落地页选的 qs_mode（demo / self），存在他自己浏览器里。
+   这里只决定「模式还没选过时」默认给什么：true = 带示例数据。
+   一份代码撑两种形态，不用维护两个域名。 */
+window.QS_SEED = true;
+</script>
+<script>
+/* 预判首屏，别让顶栏在落地页闪一下。
+   规则和 app.js 的 render() 保持一致：没 hash 且没选过模式 → 落地页 */
+(function () {
+  try {
+    var h = (location.hash || "").replace("#/", "").split("?")[0];
+    var chosen = localStorage.getItem("qs_mode");
+    if (h === "landing" || (!h && !chosen)) document.documentElement.className = "on-landing";
+  } catch (e) {}
+})();
+</script>
+</head>
+<body>
+<header class="topbar">
+  <button class="brand" data-nav="home">
+    <span class="brand-mark">秋</span>
+    <span class="brand-text">秋招工作台</span>
+  </button>
+  <nav class="topnav" id="topnav">
+    <button data-nav="exp"><b>1</b> 我的经历</button>
+    <button data-nav="resume"><b>2</b> 做简历</button>
+    <button data-nav="tracker"><b>3</b> 投出去</button>
+    <button data-nav="library"><b>4</b> 面试准备</button>
+  </nav>
+  <button class="gear" id="gearBtn" title="设置（API key / 个人信息）">⚙️</button>
+</header>
+
+<div class="demo-bar">
+  <b>演示版</b> 数据为示例，每个功能都能点开试 ｜ 纯前端，不用注册、不用登录，数据只存你自己浏览器
+</div>
+
+<main id="view" aria-live="polite"></main>
+
+<footer class="foot">
+  <span>🔒 数据本地存 · 状态枚举：已收藏→已投递→笔试中→面试中→Offer→结束</span>
+  <span id="buildTag" style="opacity:.55;margin-left:10px">v0.22.0</span>
+</footer>
+<div class="modal-mask" id="settingsModal" hidden>
+  <div class="modal">
+    <div class="row">
+      <h3>⚙️ 设置</h3>
+      <span class="spacer"></span>
+      <button class="btn small ghost" id="settingsClose">关闭</button>
+    </div>
+    <label class="fld"><b>DeepSeek API Key（可选）</b>
+      <input type="password" id="setKey" placeholder="sk-…（只存在本机浏览器，不会进代码）">
+    </label>
+    <p class="hint">不填也能用：AI 拆解 / 出面试题走内置通道，每天有免费次数。填了就用你自己的额度，不限次、更快。Key 只存在你这台浏览器，不上传。</p>
+    <label class="fld"><b>姓名</b><input type="text" id="setName"></label>
+    <label class="fld"><b>电话</b><input type="text" id="setPhone"></label>
+    <label class="fld"><b>邮箱</b><input type="text" id="setEmail"></label>
+    <label class="fld"><b>学校 · 专业 · 届别</b><input type="text" id="setSchool" placeholder="如：XX大学 · 计算机（本科 · 2027届）"></label>
+    <label class="fld"><b>求职意向</b><input type="text" id="setIntent" placeholder="如：产品运营（实习 / 可转正）"></label>
+    <p class="hint">个人信息用于简历生成页眉，保存在本机浏览器。</p>
+    <button class="btn" id="settingsSave">保存设置</button>
+    <div style="margin-top:16px;padding-top:14px;border-top:1.5px solid var(--line)">
+      <b style="font-size:13px">回到首屏</b>
+      <p class="hint">重新选一次「逛样板间」还是「用我自己的」。已有的经历和投递不受影响。</p>
+      <button class="btn small ghost" id="settingsLanding" style="margin-top:8px">重新选一次 →</button>
+    </div>
+    <div class="danger-zone">
+      <b>重新开始</b>
+      <p class="hint">清空本机所有经历、投递、档案，回到新人引导（API Key 保留）。想先试一遍别人拿到手看到什么，点这个。</p>
+      <div class="row" style="gap:8px;margin-top:8px">
+        <button class="btn danger small" id="settingsReset">清空并重新开始</button>
+        <button class="btn small ghost" id="settingsReseed">恢复示例经历</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="assets/app.js?v=0.22.0"></script>
+</body>
+</html>

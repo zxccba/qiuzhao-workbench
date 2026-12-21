@@ -1,0 +1,39 @@
+{
+  "profile_id": "me",
+  "answers": [
+    {
+      "id": "q-self-intro",
+      "question": "自我介绍",
+      "usage": "网申开放题 / 面试开场，按场景存多版本",
+      "variants": {
+        "通用版": "TODO_待补充",
+        "AI运营岗版": "TODO_待补充",
+        "内容运营岗版": "TODO_待补充"
+      }
+    },
+    {
+      "id": "q-why-company",
+      "question": "你为什么选择我们公司？",
+      "usage": "网申开放题",
+      "variants": {
+        "模板思路": "公司业务亮点 + 岗位匹配点 + 我的证据（从 experience_bank 取）"
+      }
+    },
+    {
+      "id": "q-project-highlight",
+      "question": "介绍一个你最自豪的项目",
+      "usage": "网申开放题 / 面试",
+      "variants": {
+        "推荐用": "图片处理分类工作台（有量化数据+可现场演示，证据最硬）"
+      }
+    },
+    {
+      "id": "q-ai-understanding",
+      "question": "你对AI在运营中的应用怎么看？",
+      "usage": "AI岗位常见开放题",
+      "variants": {
+        "通用版": "TODO_待补充"
+      }
+    }
+  ]
+}
